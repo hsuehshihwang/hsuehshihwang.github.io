@@ -10,8 +10,14 @@
   <header class="site-header">
     <nav class="site-nav" aria-label="Primary navigation">
       <a class="site-name" href="{{ '/' | relative_url }}">{{ site.title }}</a>
-      <a href="{{ '/' | relative_url }}">Home</a>
-      <a href="{{ '/pages/profile.d/' | relative_url }}">Profile</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-links">
+        <span class="nav-toggle-label">Menu</span>
+        <span aria-hidden="true">&#9776;</span>
+      </button>
+      <div class="nav-links" id="site-links">
+        <a href="{{ '/' | relative_url }}">Home</a>
+        <a href="{{ '/pages/profile.d/' | relative_url }}">Profile</a>
+      </div>
     </nav>
   </header>
 
@@ -28,6 +34,13 @@
 
   <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
   <script>
+    var navToggle = document.querySelector('.nav-toggle');
+    var siteNav = document.querySelector('.site-nav');
+    navToggle.addEventListener('click', function () {
+      var isOpen = siteNav.classList.toggle('is-open');
+      navToggle.setAttribute('aria-expanded', isOpen);
+    });
+
     document.querySelectorAll('pre code.language-mermaid').forEach(function (block) {
       var diagram = document.createElement('div');
       diagram.className = 'mermaid';

@@ -37,7 +37,8 @@ body {
 .site-nav a { color: var(--muted); text-decoration: none; }
 .site-nav a:hover { color: var(--accent); }
 .site-nav .site-name { margin-right: auto; color: var(--ink); font-weight: 700; letter-spacing: .02em; }
-.site-nav a:not(.site-name) { margin-left: 20px; }
+.nav-links { display: flex; gap: 20px; }
+.nav-toggle { display: none; }
 
 .page-shell {
   max-width: 900px;
@@ -98,6 +99,37 @@ body {
   .site-nav { padding: 16px 20px; }
   .page-shell { padding: 44px 22px 64px; }
   body { font-size: 15px; }
+
+  .nav-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 6px 0 6px 10px;
+    border: 0;
+    color: var(--muted);
+    background: transparent;
+    cursor: pointer;
+    font: inherit;
+    font-size: .8rem;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 61px;
+    right: 20px;
+    flex-direction: column;
+    gap: 0;
+    min-width: 130px;
+    padding: 7px 0;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    background: var(--paper);
+    box-shadow: 0 8px 20px rgba(41, 40, 36, .1);
+  }
+
+  .site-nav.is-open .nav-links { display: flex; }
+  .nav-links a { padding: 8px 14px; }
 }
 
 @media print {

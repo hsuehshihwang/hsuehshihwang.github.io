@@ -223,6 +223,7 @@ Software Engineer, Senior Engineer, Section Manager
 
 - Done for 3-ways conferencing function and other call features before TI BSP release.
 - Integrate firmware driver for TI VoIP chipsets and wifi chipsets.
+
 ## Skills
 
 - Familiar with embedded linux system developing with various networking chipset solutions.
