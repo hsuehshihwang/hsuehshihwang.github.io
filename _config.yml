@@ -2,6 +2,8 @@ title: Ralph's Pages
 description: Ralph Wang's experience in embedded Linux, OpenWrt, RDK-B, Yocto, and broadband gateway software.
 url: https://hsuehshihwang.github.io
 author: Ralph Wang
+exclude:
+  - HANDOFF.md
 markdown: kramdown
 kramdown:
   input: GFM
