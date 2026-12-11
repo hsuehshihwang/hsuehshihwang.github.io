@@ -2,22 +2,17 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 
-HOST=127.0.0.1
-PORT="${1:-4000}"
-PY=python3
+HOST="${HOST:-127.0.0.1}"
+PORT="${1:-${PORT:-4000}}"
 
-if [ ! -d .venv ]; then
-  echo "Creating local virtualenv in .venv ..."
-  "$PY" -m venv .venv
-fi
-
-# shellcheck disable=SC1091
-source .venv/bin/activate
-
-if [ -f requirements.txt ]; then
-  pip install -q --upgrade pip
-  pip install -q -r requirements.txt
+if command -v python3 >/dev/null 2>&1; then
+  PY="$(command -v python3)"
+elif command -v python >/dev/null 2>&1; then
+  PY="$(command -v python)"
+else
+  echo "Python 3 was not found. Install Python 3 before running this script." >&2
+  exit 1
 fi
 
 echo "Serving $(pwd) at http://$HOST:$PORT/  (Ctrl+C to stop)"
-exec python -m http.server "$PORT" --bind "$HOST"
+exec "$PY" -m http.server "$PORT" --bind "$HOST"

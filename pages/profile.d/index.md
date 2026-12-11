@@ -236,6 +236,32 @@ Software Engineer, Senior Engineer, Section Manager
 - Ionic web based framework for Android/iOS APP development.
 - Ubuntu and Yocto Linux BSP platform development. 
 
+## Technical Expertise
+
+### Networking
+
+- IPv4 and IPv6 networking, including dual-stack environments.
+- Routing, NAT, firewall, QoS, traffic control, DHCP, DNS, VLAN, and PPPoE.
+- Wi-Fi, xDSL, GPON, XG-PON, XGS-PON, and cellular WAN integration.
+
+### Embedded Linux
+
+- Embedded Linux system integration, board bring-up, BSP customization, and troubleshooting.
+- OpenWrt, RDK-B, Yocto, and vendor SDK development.
+- Linux networking services, system services, driver integration, and production debugging.
+
+### Broadband and Connectivity
+
+- Broadband gateway software for GPON, XG-PON, and XGS-PON platforms.
+- TR-069, TR-369/USP, OpenSync, OMCI, and carrier-specific requirements.
+- Interoperability testing and troubleshooting across chipsets and telecom equipment.
+
+### Development and Debugging
+
+- C, C++, shell scripting, Python, JavaScript, HTML, and CSS.
+- Network packet analysis, issue reproduction, and root-cause troubleshooting.
+- Web UI, REST/WebSocket integration, and system automation.
+
 
 
 **Updated:** 2026/12/10
