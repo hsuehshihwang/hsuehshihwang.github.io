@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Ralph's Profile
+description: Ralph Wang's professional experience in embedded Linux, networking, OpenWrt, RDK-B, Yocto, and broadband gateways.
 style: default
 ---
 
@@ -48,13 +49,13 @@ The special assistant to the chairman
 
 **Project Experience:**
 
-- OpenWRT development for XGS-PON gateway project. (2026-now)
-- RDK-B development for XGS-PON gateway project. (2025~2026) 
+- [OpenWrt](/pages/openwrt/) development for [XGS-PON](/pages/xgs-pon/) gateway project. (2026-now)
+- [RDK-B](/pages/rdk-b/) development for [XGS-PON](/pages/xgs-pon/) gateway project. (2025~2026)
 - OpenSync v6.4 developemnt and integration. (2025)
 - TR-369 (obuspa) development and integration (2025)
 - Develop xDSL wireless router firmware to help the customer to meet the carrier's spec. Customize the GUI, NAT/firewall, USB 3G/4G WAN conneciton and TR-069 functions and deal with the wireless interoperability issue with the Realtek SoC solution.
 - Resolve issues and develop GUI function for QCA WiFi related production with OpenWRT based SDK.  
-- GPON / XGPON software development for MTK(Airoha) solution with RDK-B based and openWRT based SDK. 
+- GPON / XGPON software development for MTK(Airoha) solution with [RDK-B](/pages/rdk-b/) based and [OpenWrt](/pages/openwrt/) based SDK.
 
 ---
 
@@ -68,7 +69,7 @@ Project Assistant Manager
 
 **Project Experience:**
 
-- IPC Linux platform BSP development (Ubuntu and Yocto). The chipset solutions include ARM-based CPU NXP i.MX6 (Freescale) and NVIDIA Jetson Nano, TX2, and Xavier.
+- IPC Linux platform BSP development (Ubuntu and [Yocto](/pages/yocto/)). The chipset solutions include ARM-based CPU NXP i.MX6 (Freescale) and NVIDIA Jetson Nano, TX2, and Xavier.
 
 ---
 
